@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es-CL" data-tema="dia" data-color="dia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felipe Bravo Viguera | Ingeniería en Informática</title>
+<meta name="description" content="Perfil técnico de Felipe Bravo Viguera, que está finalizando Ingeniería en Informática en la USM. Desarrollo web, backend, DevOps y más.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Felipe Bravo Viguera | Ingeniería en Informática">
+<meta property="og:description" content="Perfil técnico, experiencia y proyectos. Estoy buscando mi siguiente gran paso.">
+<meta property="og:url" content="https://thebipex.github.io/">
+<meta property="og:image" content="https://thebipex.github.io/img/compartir.jpg">
+<link rel="canonical" href="https://thebipex.github.io/">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400..700&family=Figtree:wght@400..700&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="portada">
+  <div class="escena"><div class="giro">
+    <div class="lado lado-dia"><img src="img/dia.webp" width="1200" height="1600" alt="" fetchpriority="high"></div>
+    <div class="lado lado-noche"><img src="img/noche.webp" width="1125" height="2000" alt=""></div>
+  </div></div>
+
+  <div class="barra">
+    <nav aria-label="Principal">
+      <a href="#argos">ARGOS</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="tema" role="group" aria-label="Tema y foto">
+      <button type="button" data-poner="dia">Claro</button>
+      <button type="button" data-poner="noche">Oscuro</button>
+      <button type="button" data-pausa>Pausar</button>
+    </div>
+  </div>
+
+  <h1><span class="ln">Felipe</span> <span class="ln l2">Bravo</span> <span class="ln l3">Viguera</span></h1>
+
+  <!-- Cada tema muestra cómo se ve el otro: interruptor en el claro, tabla de madera en el oscuro. -->
+  <button class="interruptor" type="button" data-alternar><img src="img/noche-duo.webp" width="788" height="900" alt=""><span>Oscuro</span></button>
+  <button class="tabla" type="button" data-alternar><b>Claro</b> <span>Cambiar tema <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M20 11A8 8 0 0 0 5.6 6.6L3 9M3 4v5h5M4 13a8 8 0 0 0 14.4 4.4L21 15M21 20v-5h-5"/></svg></span></button>
+
+  <div class="intro">
+    <p>Estoy finalizando Ingeniería en Informática en la USM y estoy buscando mi siguiente gran paso.</p>
+    <p>Desarrollé el panel web de ARGOS, primer lugar en su categoría en la Feria de Software USM 2026.</p>
+    <p class="acciones">
+      <a class="boton" href="#contacto">Escríbeme</a>
+      <a class="boton linea" href="https://github.com/THEBipex">GitHub</a>
+      <a class="boton linea" href="https://www.linkedin.com/in/ffbv/">LinkedIn</a>
+    </p>
+  </div>
+</header>
+
+<main id="contenido">
+  <!-- Umbral de ARGOS: el ojo se abre al llegar y, al seguir bajando, la cámara entra por la estrella hasta el panel de ARGOS. Es decorativo. -->
+  <div class="umbral" aria-hidden="true">
+    <div class="umbral-fijo">
+      <!-- Emblema de ARGOS: el logo vectorizado (img/argos-emblema.svg, como imagen para que no se repinte en cada cuadro) y, encima, un par de párpados por ojo,
+           recortados con la forma exacta de ese ojo. tema.js los cierra y los abre con el scroll. -->
+      <div class="ojo">
+      <img class="ojo-base" src="img/argos-emblema.svg" width="1181" height="888" alt="" decoding="async">
+      <svg class="ojo-tapas" viewBox="0 0 1181 888" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<g class="parpados ojito" data-l="511.5 101.9" data-r="668.5 101.4" data-h="32.1 36.9"><clipPath id="ojo0"><path transform="scale(.33333)" d="M1763,203c0,0,0,0,2,0c1,0,3,0,4,0c2,0,5,0,7,0c1,0,3,0,4,0c1,0,3,0,4,0c3,0,3,0,5,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,2,0,5,1c5,0,5,0,7,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,2,0,5,1c5,0,5,0,7,2c1,0,2,0,4,1c3,0,3,0,5,2c1,0,2,0,4,1c3,0,3,0,5,2c1,0,2,0,4,1c3,0,3,0,5,2c1,0,2,0,4,1c3,0,3,0,5,2c1,0,2,0,4,1c3,0,3,0,5,2c2,1,3,1,5,2c2,1,4,2,6,3c1,0,2,1,3,2c13,6,26,13,39,19c1,0,2,1,3,1c3,2,5,4,7,6c2,1,2,1,5,2c4,2,7,4,10,7c0,0,0,0,3,1c2,1,4,3,6,5c1,0,2,1,2,1c4,1,6,4,8,6c2,2,4,3,7,4c1,1,3,3,4,4c2,1,3,1,5,2c2,1,2,1,3,3c0,6-3,8-7,12c-4,3-8,5-12,7c-3,1-4,2-6,4c-2,1-4,2-6,3c0,0-1,1-1,1c-3,3-7,5-11,7c-3,1-3,1-4,2c-2,2-4,3-6,4c-1,0-1,1-2,1c-2,1-3,1-5,2c-4,2-7,4-10,7c-3,1-5,3-8,4c-1,0-3,1-4,2c-1,0-2,1-3,1c-3,2-7,3-10,5c-1,0-1,1-2,1c-5,2-9,5-14,7c-18,10-18,10-23,11c-5,1-9,4-14,6c-2,2-5,3-7,3c-4,1-6,2-9,4c-2,1-4,2-6,2c-5,1-8,3-12,6c-19,12-19,12-29,12c0,0,0,0-3,2c-2,0-2,0-4,0c-1,0-2,0-2,0c-1,0-2,0-3,1c-2,0-3,0-5,0c0,0-1,0-2,0c-2,0-2,0-4,1c-1,0-1,1-2,1c-1-1-2-1-3-2c-2,0-2,0-4,0c-1,0-2,0-3,0c0,0,0,0-2,0c-2-1-3-1-5-1c-1,0-1,0-2,0c-2,0-2,0-5-2c-1,0-2,0-4,0c-7-1-14-5-20-9c0,0,0,0-3-2c-2-1-3-2-5-4c-4-3-6-4-11-4c-2,0-2,0-5-2c-1,0-2-1-3-1c-4-1-7-2-10-4c-2-1-2-1-5-2c-5-1-10-4-14-6c-4-2-7-3-11-4c-3-1-5-2-8-4c0,0,0,0-2-1c-6-3-13-6-19-9c-3-2-7-4-11-6c-2-1-2-1-4-3c-4-2-7-4-11-6c-1,0-1-1-2-1c-3-2-6-3-9-5c-3-1-5-3-8-5c-2-1-3-2-5-3c-1,0-1-1-2-1c-2-2-4-3-7-4c-4-2-7-4-10-7c-2-1-3-2-5-3c-1,0-1,0-4-3c-1,0-2-1-2-1c-3-2-5-3-7-5c-1,0-2-1-3-1c-2-2-2-2-3-4c0-2,0-2,1-4c3-3,6-4,10-6c0,0,0,0,2-2c2-2,2-2,4-3c3-1,4-2,7-4c2-3,4-5,8-6c1-1,1-1,2-2c2-2,4-3,7-4c1-1,1-1,2-2c2-2,4-3,7-4c3-1,6-3,8-5c2-2,4-3,7-4c2-1,4-2,6-3c1,0,2-1,3-1c3-2,3-2,5-4c2-2,4-3,7-4c2-1,4-2,6-3c1-1,2-1,3-2c3-1,3-1,4-2c1,0,2,0,3,0c4-1,4-1,6-3c2-1,3-1,5-2c6-3,6-3,7-4c1,0,2,0,3,0c4-1,4-1,6-3c2-1,3-1,5-2c0,0,1-1,1-1c1,0,1,0,3,0c4-1,4-1,6-3c3,0,5-1,8-1c2,0,2,0,4-2c1,0,1,0,7-1c1-1,1-1,2-2c3,0,5-1,8-1c2,0,2,0,4-2c3,0,5-1,8-1c2,0,2,0,4-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7,0,10-1c6,0,9-2,15-2Z"/></clipPath><g clip-path="url(#ojo0)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="242.1 204" data-r="344.6 145.6" data-h="52.9 44.1"><clipPath id="ojo1"><path transform="scale(.33333)" d="M787,389c2,0,3,0,5,2c3,0,7,0,10,1c6,0,6,0,8,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,4,0,7,1c6,0,6,0,8,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,4,0,7,1c6,0,6,0,8,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,4,0,7,1c6,0,6,0,8,2c2,0,4,0,7,1c6,0,6,0,8,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,2,0,5,1c5,0,5,0,7,2c2,0,4,0,7,1c6,0,6,0,8,2c3,0,5,0,8,1c8,0,8,0,10,2c2,0,4,0,7,1c6,0,6,0,8,2c1,0,2,0,3,0c4,1,5,1,7,4c2,3,2,3,2,6c-1,3-3,5-5,7c-1,2-2,4-3,6c-1,1-2,2-3,3c0,1-1,2-1,3c-2,3-3,4-5,6c0,1-1,2-1,3c-2,3-3,4-5,6c0,1-1,2-1,3c-2,3-4,5-7,7c-2,3-3,5-4,8c-1,1-2,2-3,3c0,1-1,2-1,3c-2,3-4,5-7,7c-2,3-3,5-4,8c-1,1-2,2-3,3c0,1-1,2-1,3c-2,3-3,4-5,6c0,1-1,2-1,3c-2,3-3,4-5,6c0,1-1,2-1,3c-2,3-3,4-5,6c0,1-1,2-1,3c-2,3-3,4-5,6c-3,4-3,8-4,13c0,2,0,2-2,5c0,2-1,4-1,6c-2,7-5,13-9,19c0,1-1,2-1,3c-5,7-12,13-18,19c-1,1-2,2-2,3c-4,4-8,7-13,9c0,0-1,1-1,2c-5,4-11,5-17,7c-8,2-8,2-9,3c-3,1-6,1-9,2c-2,0-2,0-3,1c-4,0-9,0-13,0c-1,0-2,0-3,0c-1,0-1,0-4,0c-1,0-2,0-3,0c-3,0-5-1-7-2c-1,0-2,0-4,0c-4-1-8-2-11-4c-3-1-5-2-8-3c-5-1-9-3-13-7c-4-1-8-1-13-1c-1,0-2,0-3,0c-1,0-1,0-2,0c-1,0-2,0-3,0c-2,0-4,1-6,2c-3,0-6,1-8,1c-3,0-3,0-5,1c-3,2-7,1-10,2c-3,0-3,0-5,1c-4,2-8,1-13,2c-3,0-4,1-7,2c-3,0-6,1-8,1c-3,0-3,0-5,1c-4,2-8,1-13,2c-3,0-3,0-5,1c-3,1-6,1-9,1c-1,0-2,1-4,1c-3-1-3-1-5-3c-2-3-2-3-2-6c1-3,1-3,2-4c0-3,0-6,1-9c0-3,0-3,2-6c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c1-2,1-2,1-4c1-4,1-4,2-5c0-3,0-6,1-9c0-3,0-3,2-6c1-2,1-2,1-4c1-4,1-4,2-5c0-2,0-5,1-7c0-2,0-2,2-5c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c1-2,1-2,1-4c1-4,1-4,2-5c0-2,0-5,1-7c0-2,0-2,2-5c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c1-2,1-2,1-4c1-4,1-4,2-5c0-2,0-5,1-7c0-2,0-2,2-5c0-2,0-2,0-4c1-7,4-13,9-17Z"/></clipPath><g clip-path="url(#ojo1)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="837.5 145.5" data-r="939 205" data-h="52.5 42.3"><clipPath id="ojo2"><path transform="scale(.33333)" d="M2752,390c4,1,7,4,9,8c1,3,1,3,2,7c1,2,1,3,2,5c0,1,0,1,0,2c1,2,1,2,2,4c0,2,0,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c1,2,1,5,2,7c0,1,1,1,1,2c0,2,0,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,3,1,6,1,9c0,3,0,3,2,6c1,2,1,5,2,7c0,1,1,1,1,2c0,2,0,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c1,2,1,5,2,7c0,1,0,1,1,3c0,3,0,3-2,6c-2,2-2,2-4,2c-3,0-3,0-5-1c-2-1-5-1-7-1c-6-1-6-1-8-2c-3-1-6-1-9-1c-4-1-7-1-11-3c-3,0-3,0-5,0c-6-1-6-1-8-2c-3-1-6-1-9-1c-4-1-7-1-11-3c-3,0-3,0-5,0c-6-1-6-1-8-2c-3-1-6-1-9-1c-4-1-7-1-11-3c-11-2-19,2-28,7c-6,3-13,4-20,5c-2,0-2,0-4,1c-2,1-4,1-7,1c0,0,0,0-2,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-1,0-1,0-2,0c-1,0-1,0-3,0c-2,0-4-1-6-2c-2,0-2,0-5,0c-6-1-11-3-16-5c-1-1-3-1-4-2c-2-1-3-1-5-2c0,0-1-1-2-1c-5-2-8-5-12-8c-1,0-2-1-2-1c-4-3-8-6-11-10c-1-1-2-1-2-2c-4-4-7-7-9-12c-1-1-1-2-2-2c-3-4-4-7-6-11c0,0,0,0-1-2c-3-5-4-10-6-15c0-1-1-1-1-2c0-2,0-4,0-6c-1-8-5-13-11-19c-1-2-3-5-4-7c-1-1-2-2-3-3c-2-3-4-6-6-9c0,0,0,0-1-2c-2-2-4-5-5-7c0,0,0,0-1-2c-2-2-4-5-5-7c0,0,0,0-1-2c-2-2-2-2-3-4c-2-3-4-6-7-8c-1-2-3-5-4-7c-1-1-2-2-3-3c-2-3-4-6-6-9c-1-1-2-2-3-3c-2-3-4-6-6-9c0,0,0,0-1-2c-2-2-4-5-5-7c0-1-1-1-1-2c-2-2-4-5-5-7c0-1-1-1-1-2c-1,0-1,0-1-2c1-2,1-2,4-4c2,0,5-1,7-1c1-1,1-1,2-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7,0,10-1c6,0,6,0,8-2c3,0,7,0,10-1c6,0,6,0,8-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7,0,10-1c6,0,6,0,8-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7,0,10-1c6,0,6,0,8-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7,0,10-1c6,0,6,0,8-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c3,0,3,0,7-1c6,0,6,0,7-1Z"/></clipPath><g clip-path="url(#ojo2)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="69.7 351.5" data-r="138.2 336.8" data-h="34 47.2"><clipPath id="ojo3"><path transform="scale(.33333)" d="M434,903c2,1,2,1,3,3c0,3,0,3,0,5c-1,1-1,1-2,2c0,2,0,2,0,5c-1,5-1,5-3,7c0,2,0,2,0,5c-1,5-1,5-3,7c0,2,0,2,0,5c-1,5-1,5-3,7c0,1,0,2,0,4c-1,3-1,3-3,5c0,2,0,2,0,5c-1,5-1,5-3,7c0,2,0,2,0,5c-1,5-1,5-3,7c0,1,0,2,0,4c-1,3-1,3-3,5c0,3,0,3-1,6c0,7,0,7-1,10c1,2,2,4,3,7c3,5,5,9,6,15c0,0,1,1,1,1c0,1,0,3,0,4c0,1,0,2,0,3c0,0,0,0,0,2c0,1,0,2,0,3c0,2,0,4,0,6c0,3,0,7,0,10c0,2,0,3,0,5c0,1,0,2,0,3c0,1,0,2,0,3c0,1,0,1,0,2c0,2,0,2-2,4c0,1,0,2,0,4c-1,3-1,3-3,5c-1,2-1,3-2,5c-2,4-4,7-7,10c0,1-1,2-1,2c-1,3-3,5-5,7c-1,1-2,2-2,3c-1,1-2,1-3,2c-1,1-1,2-2,3c-1,0-2,1-3,2c0,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-6,3-6,3-7,4c-1,0-1,0-3,0c-4,1-4,1-6,3c-3,0-5,0-8,0c0,0-1,0-2,0c-3,0-6,0-9,1c-3,0-5,0-7,0c-1,0-1,0-3,0c-5,0-5,0-7,2c0,0,0,0-2,1c-3,1-3,1-5,3c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-2,2-4,3c-3,1-4,2-6,5c-3,2-5,4-9,5c-1,1-1,1-2,2c-2,2-2,2-4,3c-3,1-4,2-6,5c-3,2-5,4-9,5c-1,1-1,1-2,2c-2,2-2,2-4,3c-3,1-4,2-6,5c-4,3-4,3-7,3c-4-2-5-4-7-9c0,0-1-1-1-1c0-3,0-7-1-10c0-3,0-3-2-5c0-3,0-5,0-8c-1-8-1-8-3-11c0-3-1-6-1-9c0-3,0-3-2-6c0-3,0-6-1-10c0-3,0-5-2-8c0-3,0-6-1-10c0-3,0-5-2-8c0-3-1-6-1-9c0-3,0-3-2-6c0-3,0-6-1-10c0-3,0-5-2-8c0-3,0-6-1-10c0-3,0-5-2-8c0-3-1-6-1-9c0-3,0-3-2-6c0-3,0-6-1-10c0-3,0-5-2-8c0-3,0-6-1-10c0-3,0-5-2-8c0-3,0-6-1-10c0-3,0-5-2-8c0-3,0-6-1-10c0-3,0-5-2-8c-1-4-1-7,1-11c3-3,5-5,9-6c2,0,4,0,6,0c3,0,3,0,6-2c2,0,5-1,7-1c2,0,2,0,5-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6,0,10-1c3,0,5,0,8-2c2,0,5-1,7-1c2,0,2,0,5-2c3,0,6,0,10-1c3,0,5,0,8-2c3,0,6-1,9-1c3,0,3,0,6-2c2,0,5-1,7-1c2,0,2,0,5-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6,0,10-1c3,0,5,0,8-2c3,0,6-1,9-1c3,0,3,0,6-2c3,0,6,0,10-1c6,0,10-3,16-2Z"/></clipPath><g clip-path="url(#ojo3)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="1042.7 337.2" data-r="1111.2 351.1" data-h="33.9 47.6"><clipPath id="ojo4"><path transform="scale(.33333)" d="M3116,903c1,0,2,0,4,0c3,0,3,0,6,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,3,0,6,1c6,0,6,0,9,2c3,0,5,0,8,1c7,0,7,0,10,2c3,0,3,0,6,1c6,0,6,0,9,2c2,0,2,0,5,1c3,0,4,0,7,2c3,0,5,0,8,1c7,0,7,0,10,2c2,0,2,0,5,1c3,0,4,0,7,2c3,0,6,0,9,0c4,1,5,2,7,5c0,3,0,3,0,6c0,1,0,2,0,3c0,3,0,3-2,6c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,5,0,8c-1,7-1,7-3,10c0,2,0,2,0,5c-1,3-1,4-3,7c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,3,0,6c-1,6-1,6-3,9c0,3,0,5,0,8c-1,7-1,7-3,10c0,3,0,3,0,6c-1,6-1,6-3,9c0,3,0,3,0,6c-1,6-1,6-3,9c0,3,0,3,0,6c-1,6-1,6-3,9c0,3,0,7-1,10c0,6,0,6-2,8c0,2,0,2,0,5c-1,3-1,5-3,8c-2,1-2,1-4,1c-4-1-6-4-8-6c-2-2-2-2-4-3c-4-1-6-4-8-6c-2-2-4-3-7-4c-1-1-3-3-4-4c-1,0-2-1-2-1c-4-1-6-4-8-6c-2-2-4-3-7-4c-1-1-3-3-4-4c-1,0-2-1-2-1c-4-1-6-4-8-6c-2-2-4-3-7-4c-1-1-3-3-4-4c-2-1-2-1-5-2c-6-3-6-3-7-4c-2,0-5,0-7,0c-2,0-4,0-5,0c-3,0-5,0-7,0c-3-1-5-1-7-1c-1,0-2,0-3,0c-5,0-5,0-7-2c-1,0-2,0-3,0c-4-1-4-1-6-3c-2-1-3-1-5-2c-4-2-7-4-10-7c-1,0-2-1-2-1c-3-1-5-3-7-5c-1-1-2-2-3-2c-1-1-1-2-2-3c-1-1-2-1-3-2c0-1-1-2-2-3c-1,0-1-1-2-2c-2-2-3-4-4-7c-1-1-1-1-2-2c-2-2-3-4-4-7c-3-6-3-6-4-7c0-1,0-2,0-3c-1-4-1-4-3-6c0-2,0-2,0-4c0-1,0-2,0-3c0-1,0-2,0-2c0-1,0-2,0-3c0-2,0-4,0-6c0-3,0-6,0-10c0-1,0-3,0-5c0-1,0-2,0-3c0-1,0-1,0-3c0,0,0,0,0-2c0-2,0-2,2-5c0-1,1-2,1-3c1-3,2-5,3-8c2-4,3-8,2-13c0-1,0-2,0-3c0-6,0-6-2-8c0-1,0-1-1-7c-1-1-1-1-2-2c0-3-1-5-1-8c0-2,0-2-2-4c0-2-1-5-1-7c-1-1-1-1-2-2c0-3-1-7-1-10c0-3,0-3-2-5c0-2-1-5-1-7c-1-1-1-1-2-2c0-3-1-5-1-8c0-2,0-2-2-4c0-3-1-5-1-8c0-2,0-2-2-4c-1-7-1-7,1-10c3-2,6-1,9-1Z"/></clipPath><g clip-path="url(#ojo4)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="72.8 564.6" data-r="142.8 576.8" data-h="49.6 35.2"><clipPath id="ojo5"><path transform="scale(.33333)" d="M256,1546c1,1,1,1,2,1c1,0,2,1,3,1c2,1,4,3,6,5c0,0,0,0,2,1c4,1,6,4,8,6c2,2,4,3,7,4c1,1,3,3,4,4c1,0,2,1,3,1c2,1,4,3,6,5c1,0,2,1,2,1c4,1,6,4,8,6c2,2,4,3,7,4c1,1,3,3,4,4c1,0,2,1,3,1c2,1,4,3,6,5c1,0,2,1,2,1c3,1,4,2,7,5c2,2,4,4,8,5c6,3,6,3,7,4c3,0,5,0,8,1c2,0,2,0,4,2c1,0,2,0,4,1c3,0,3,0,5,2c1,0,2,0,4,1c3,0,3,0,5,2c2,1,3,1,5,2c5,2,9,5,12,9c1,1,2,1,2,2c1,1,3,2,4,3c2,2,4,4,6,6c1,1,2,3,3,4c1,0,1,1,2,1c3,3,5,6,6,10c3,6,3,6,4,7c0,1,0,2,0,3c1,4,1,4,3,6c0,2,1,5,1,7c1,1,1,1,2,2c0,3,0,3,0,7c0,1,0,1,0,2c0,1,0,3,0,4c0,2,0,5,0,7c0,1,0,3,0,4c0,1,0,3,0,4c0,3,0,3-2,6c-1,2-1,2-1,4c-1,4-1,4-2,5c0,3,0,3,0,6c1,1,1,1,2,2c0,3,1,7,1,10c0,3,0,3,2,5c0,3,1,5,1,8c0,2,0,2,2,4c0,3,1,5,1,8c0,2,0,2,2,4c0,3,1,5,1,8c0,2,0,2,2,4c0,3,1,7,1,10c0,3,0,3,2,5c0,2,1,5,1,7c1,1,1,1,2,2c0,3,1,7,1,10c0,3,0,3,2,5c0,3,1,5,1,8c0,2,0,2,2,4c1,2,1,2,0,5c-2,2-4,5-7,6c-1-1-3-1-4-2c-3,0-6,0-10-1c-3,0-5,0-8-2c-3,0-3,0-6,0c-6-1-6-1-9-3c-3,0-3,0-6,0c-6-1-6-1-9-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-2,0-2,0-4,0c-4-1-5-1-8-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-3,0-3,0-6,0c-6-1-6-1-9-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-2,0-2,0-4,0c-4-1-5-1-8-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-3,0-5,0-7,0c-8-1-8-1-11-3c-3,0-3,0-6,0c-6-1-6-1-9-3c-2,0-4,0-6,0c-7-1-7-1-10-3c-2-3-2-4-2-8c1-11,1-11,4-15c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-3,0-3,1-6c0-6,0-6,2-9c0-3,0-3,1-6c0-6,0-6,2-9c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-3,0-3,1-6c0-6,0-6,2-9c0-3,0-3,1-6c0-6,0-6,2-9c0-2,0-2,1-4c0-4,0-5,2-8c0-3,0-3,1-6c0-6,0-6,2-9c0-2,0-2,1-4c0-4,0-5,2-8c0-3,0-3,1-6c0-6,0-6,2-9c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-2,1-4c0-4,0-5,2-8c0-2,0-4,0-6c1-5,2-8,5-12c2-1,2-1,4-1Z"/></clipPath><g clip-path="url(#ojo5)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="1037.8 576" data-r="1107.7 563.4" data-h="48.3 35"><clipPath id="ojo6"><path transform="scale(.33333)" d="M3290,1545c3,1,3,2,5,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,2,1,5,1,7c0,2,0,2,2,5c0,3,1,6,1,9c0,3,0,3,2,6c0,2,1,5,1,7c0,2,0,2,2,5c0,3,1,6,1,9c0,3,0,3,2,6c0,2,1,5,1,7c0,2,0,2,2,5c0,3,1,6,1,9c0,3,0,3,2,6c0,3,1,6,1,9c0,3,0,3,2,6c0,3,1,6,1,9c0,3,0,3,2,6c0,3,1,6,1,9c0,3,0,3,2,6c0,3,1,6,1,9c0,3,0,3,2,6c0,3,1,6,1,9c0,3,0,3,2,6c0,2,1,5,1,7c0,2,0,2,2,5c0,3,0,6,1,10c0,3,0,5,2,8c0,2,1,5,1,7c0,2,0,2,2,5c0,3,0,5,1,7c0,8,0,8,1,10c0,1,0,1,0,2c-3,3-4,6-8,7c-2,0-3,0-5,0c-2,0-2,0-5,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,0-6,1-9,1c-3,0-3,0-6,2c-3,0-6,0-10,1c-3,0-5,0-8,2c-3,1-7,1-10-1c-2-3-1-6-1-10c1-1,1-1,2-2c0-2,0-2,1-5c0-5,0-5,2-7c0-2,0-2,1-5c0-5,0-5,2-7c0-1,0-2,1-3c0-4,0-4,2-6c0-2,0-2,1-5c0-5,0-5,2-7c0-1,0-2,1-3c0-4,0-4,2-6c0-2,0-2,1-5c0-5,0-5,2-7c0-2,0-2,1-5c0-5,0-5,2-7c0-1,0-2,1-3c0-4,0-4,2-6c0-3,0-5,0-7c0-1,0-2,0-3c0-3,0-5-2-8c-1-2-1-5-2-7c0,0,0,0-1-2c0-3,0-6-1-9c0-3,0-3-2-6c0-3,0-3,0-7c0-1,0-2,0-3c0-3,0-3,2-5c0-2,0-4,1-6c0-7,0-7,2-9c0-1,0-2,1-3c0-4,0-4,2-6c1-2,1-3,2-5c2-4,4-7,7-10c0,0,0,0,1-2c2-4,5-7,8-11c1,0,1,0,2-2c4-3,6-6,11-7c1-1,1-1,2-2c2-2,4-3,7-4c6-3,6-3,7-4c1,0,2,0,3,0c4-1,4-1,6-3c3,0,7-1,10-1c3,0,3,0,5-2c3,0,7-1,10-1c3,0,3,0,5-2c1,0,2-1,2-1c3-1,3-1,5-3c2-2,4-3,7-4c0,0,0,0,2-2c2-2,4-3,7-4c0,0,0,0,2-2c2-2,4-3,7-4c0,0,0,0,2-2c2-2,2-2,4-3c3-1,4-2,7-4c2-3,4-5,8-6c1-1,1-1,2-2c2-2,4-3,7-4c1-1,1-1,2-2c2-2,2-2,4-3c3-1,4-2,7-4c2-3,4-5,8-6c1-1,1-1,2-2c2-2,2-2,5-2Z"/></clipPath><g clip-path="url(#ojo6)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="244.7 699.7" data-r="345.5 755.6" data-h="40.6 51.8"><clipPath id="ojo7"><path transform="scale(.33333)" d="M740,2059c3,0,3,0,6,2c3,0,5,0,7,0c1,0,1,0,3,0c2,0,4,0,7,1c3,0,6,0,9,0c0,0,1,0,2,0c3,0,5,0,8,2c3,0,5,0,8,0c1,0,2,0,2,0c3,0,5,0,8,1c3,0,7,0,10,0c1,0,1,0,2,0c4,0,6,0,9,2c3,0,3,0,7,0c0,0,1,0,2,0c2,0,4,0,6,1c3,0,6,0,8,0c1,0,3,0,4,0c3,0,3,0,6,2c3,0,3,0,7,0c1,0,2,0,3,0c3,0,3,0,6-2c2-1,2-1,4-1c4-1,4-1,5-2c3,0,6,0,9-1c3,0,3,0,6-2c3,0,3,0,7,0c1,0,1,0,4,0c3,0,3,0,6,2c3,0,3,0,6,1c6,0,6,0,9,2c2,0,3,1,5,1c8,3,15,6,22,11c1,0,2,1,2,1c5,3,9,7,13,11c0,1,1,2,2,3c1,1,2,2,3,2c0,1,1,2,2,3c2,2,4,5,5,8c1,1,1,2,2,3c4,4,5,9,7,15c3,8,3,8,4,11c0,1,0,3,0,4c1,5,3,7,6,10c3,3,4,5,5,8c1,2,3,3,4,5c0,1,1,2,1,2c2,3,4,6,7,8c1,2,3,5,4,7c1,1,2,2,3,4c2,2,4,5,6,8c0,1,1,1,2,2c1,2,1,2,2,4c2,3,4,6,7,8c1,2,3,5,4,7c1,1,2,2,3,4c2,2,4,5,6,8c1,1,2,2,3,4c2,2,4,5,6,8c1,1,2,2,3,4c2,2,4,5,6,8c1,1,1,2,2,2c0,1,1,2,1,3c-2,3-2,4-5,6c-4,1-4,1-7,1c-1,1-1,1-2,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-7,0-10,1c-6,0-6,0-8,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-3,0-7,1-10,1c-3,0-3,0-5,2c-2,0-5,1-7,1c-1,1-1,1-2,2c-3,0-7,0-10,1c-6,0-6,0-8,2c-4,0-5-2-8-4c-3-4-4-7-4-12c0-2,0-2-2-5c0-3-1-6-1-9c0-3,0-3-2-6c-1-2-1-5-2-7c0-1-1-1-1-2c0-2,0-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c-1-2-1-5-2-7c0,0,0,0-1-2c0-2,0-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c-1-2-1-5-2-7c0-1-1-1-1-2c0-3,0-6-1-9c0-3,0-3-2-6c0-2-1-5-1-7c0-2,0-2-2-5c0-2-1-5-1-7c0-2,0-2-2-5c0-4,0-6,1-10c4-3,7-2,11-2Z"/></clipPath><g clip-path="url(#ojo7)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="834.5 755.6" data-r="936 698.1" data-h="40.2 52.4"><clipPath id="ojo8"><path transform="scale(.33333)" d="M2805,2056c1,0,2-1,3-1c4,0,5,0,9,3c0,1,0,1,1,3c-1,2-1,2-2,4c0,1-1,3-1,4c-1,4-1,4-2,5c0,3,0,6-1,9c0,3,0,3-2,6c0,2,0,2,0,5c-1,3-1,4-3,7c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c0,2,0,2,0,5c-1,3-1,4-3,7c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c0,2,0,2,0,5c-1,3-1,4-3,7c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c0,2,0,2,0,5c-1,3-1,4-3,7c0,2,0,2,0,5c-1,3-1,4-3,7c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c0,2,0,2,0,5c-1,3-1,4-3,7c0,2,0,2,0,5c-1,3-1,4-3,7c-1,2-1,2-1,4c-1,4-1,4-2,5c0,2,0,5-1,7c0,2,0,2-2,5c0,2,0,2,0,4c-1,5-3,8-6,11c-2,2-3,3-6,3c-1-1-1-1-2-2c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-3,0-5,0-8,0c-8-1-8-1-10-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-3,0-5,0-8,0c-8-1-8-1-10-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-4-1-6-1-8-4c-1-1-1-2-2-3c1-3,3-5,6-7c2-3,2-3,3-6c2-3,3-4,5-6c2-2,3-3,5-6c1-3,3-5,6-7c1-2,1-2,3-5c1-3,3-5,6-7c1-2,1-2,3-5c1-3,3-5,6-7c1-2,1-2,3-5c1-3,3-5,6-7c1-2,1-2,3-5c1-3,3-5,6-7c1-2,1-2,3-5c1-3,3-5,6-7c2-3,3-5,4-8c1,0,1-1,2-1c2-3,1-6,2-9c0-8,0-8,2-11c0-2,1-4,1-6c1-3,3-7,5-10c0,0,0,0,1-2c1-1,1-3,2-4c1-1,1-3,2-4c4-7,9-13,15-19c0,0,1-1,1-1c8-7,15-13,24-17c3-1,5-2,8-3c2-2,4-3,7-3c4-1,4-1,5-2c1,0,3,0,4,0c1,0,2,0,3,0c1,0,2,0,3,0c1,0,2,0,3,0c2,0,4,0,6,0c3,0,6,0,9,0c2,0,4,0,6,0c1,0,2,0,3,0c1,0,2,0,3,0c0,0,0,0,2,0c2,0,2,0,5,2c2,1,5,1,7,2c0,0,0,0,2,1c2,0,3,0,5,0c0,0,0,0,3,0c2,0,2,0,5-2c3,0,3,0,6,0c1,0,2,0,4,0c2,0,5-1,7-1c1,0,3,0,4,0c1,0,2,0,3,0c3,0,3,0,6-2c3,0,5,0,7,0c1,0,2,0,3,0c3,0,6,0,9-1c2,0,4,0,7,0c0,0,1,0,2,0c3,0,5,0,8-2c3,0,6,0,9,0c1,0,1,0,2,0c4,0,8,0,11-1c3,0,6,0,8,0c1,0,2,0,3,0c6,0,11-2,17-2Z"/></clipPath><g clip-path="url(#ojo8)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados ojito" data-l="511.5 791.3" data-r="668.5 791.3" data-h="31.8 32.2"><clipPath id="ojo9"><path transform="scale(.33333)" d="M1772,2275c1,0,2,0,3,0c3,0,3,0,6,2c3,0,3,0,6,1c6,0,6,0,9,2c2,0,2,0,5,1c3,0,4,0,7,2c2,0,2,0,5,1c3,0,4,0,7,2c3,0,3,0,6,1c6,0,6,0,9,2c2,0,2,0,5,1c3,0,4,0,7,2c2,0,3,1,5,1c6,2,12,4,17,7c3,1,6,2,9,3c7,2,13,5,20,8c3,2,6,3,10,4c3,1,5,2,8,4c1,0,1,0,2,1c6,2,11,5,16,8c5,2,10,5,14,7c1,0,2,1,2,1c3,2,6,3,10,5c0,0,0,0,3,1c0,0,0,0,2,2c3,1,6,3,8,5c2,1,3,2,5,3c3,1,5,2,7,4c4,3,7,4,11,6c2,1,3,1,4,2c1,0,2,1,2,1c2,1,4,2,5,4c0,4,1,6-2,9c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-1,1-1,1-2,2c-2,2-4,3-7,4c-2,1-4,2-6,3c-3,2-6,3-9,4c-3,2-3,2-5,4c-2,2-4,3-7,4c-6,3-6,3-7,4c-1,0-1,0-3,0c-4,1-4,1-6,3c-2,1-3,1-5,2c-2,1-4,2-6,3c-1,1-2,1-3,2c-3,1-3,1-4,2c-1,0-1,0-3,0c-4,1-4,1-6,3c-2,0-5,1-7,1c-1,1-1,1-2,2c-2,1-3,1-5,2c0,0-1,1-1,1c-1,0-1,0-3,0c-4,1-4,1-6,3c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-5,1-8,1c-2,0-2,0-4,2c-3,0-7,0-10,1c-6,0-6,0-8,2c-2,0-2,0-6,0c-1,0-2,0-3,0c-1,0-2,0-3,0c-2,0-3,0-4,0c-1,0-2,0-3,0c-1,0-2,0-4,0c-2,0-2,0-4-2c-3,0-5,0-8,0c-8-1-8-1-10-3c-2,0-4,0-6,0c-7-1-7-1-9-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-2,0-2,0-5,0c-5-1-5-1-7-3c-1,0-2,0-3,0c-4-1-4-1-6-3c-1,0-2,0-3,0c-4-1-4-1-6-3c-1,0-2,0-3,0c-4-1-4-1-6-3c-2-1-3-1-5-2c0,0-1-1-1-1c-1,0-2,0-3,0c-4-1-4-1-6-3c-2-1-3-1-5-2c0,0-1-1-1-1c-1,0-2,0-3,0c-4-1-4-1-6-3c-2-1-3-1-5-2c-2-1-4-2-6-3c-1,0-2-1-3-1c-5-3-10-5-15-8c-1,0-2-1-3-1c-3-2-5-4-7-6c-2-1-2-1-5-2c-2-1-4-2-6-3c-1,0-2-1-3-1c-3-2-5-4-7-6c-1,0-2-1-2-1c-3-1-5-3-7-5c-2-1-2-1-5-2c-4-2-7-4-10-7c0,0,0,0-2-1c-4-1-6-4-8-6c-2-2-2-2-4-3c-3-1-5-3-7-5c-1-1-2-1-3-2c-1-2-1-2-1-4c1-3,3-4,6-5c2-1,3-2,5-2c0-1,0-1,2-2c2-1,2-1,3-2c2-2,4-3,6-4c0,0,1-1,2-1c1,0,1-1,2-1c6-3,12-5,17-9c10-6,20-11,31-16c5-2,10-5,15-7c1-1,1-1,2-1c3-2,5-3,8-5c1,0,2,0,3-1c5-1,8-2,12-4c4-3,8-5,14-6c4-1,9-3,13-5c3-2,5-3,9-4c4,0,7-2,11-3c1-1,3-1,5-1c0-1,1-1,2-1c1-1,3-1,5-2c0,0,1,0,2-1c0,0,0,0,2,0c2-1,2-1,3-2c2,0,5,0,7-1c2,0,2,0,5-2c3,0,6-1,9-1c3,0,3,0,6-2c2-1,2-1,4-1c4-1,4-1,5-2c3,0,6,0,9-1c5,0,7-2,13-2Z"/></clipPath><g clip-path="url(#ojo9)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="8"/><path class="pestana inf" stroke-width="8"/></g></g>
+<g class="parpados central" data-l="127 455.1" data-r="1053 455.2" data-h="203.5 194.1"><clipPath id="ojoc"><path d="M127,459.3 L142.4,444.6 L157.9,430.6 L173.3,417.3 L188.7,404.5 L204.2,392.4 L219.6,380.8 L235,369.9 L250.5,359.5 L265.9,349.6 L281.3,340.3 L296.8,331.5 L312.2,323.3 L327.6,315.5 L343.1,308.2 L358.5,301.5 L373.9,295.2 L389.4,289.3 L404.8,284 L420.2,279.1 L435.7,274.6 L451.1,270.6 L466.5,267 L482,263.8 L497.4,261.1 L512.8,258.8 L528.3,256.9 L543.7,255.5 L559.1,254.4 L574.6,253.8 L590,253.6 L605.4,253.8 L620.9,254.4 L636.3,255.4 L651.7,256.9 L667.2,258.7 L682.6,261 L698,263.8 L713.5,266.9 L728.9,270.5 L744.3,274.5 L759.8,279 L775.2,283.9 L790.6,289.2 L806.1,295.1 L821.5,301.4 L836.9,308.2 L852.4,315.5 L867.8,323.3 L883.2,331.5 L898.7,340.4 L914.1,349.7 L929.5,359.6 L945,370.1 L960.4,381.1 L975.8,392.7 L991.3,404.9 L1006.7,417.7 L1022.1,431.2 L1037.6,445.3 L1053,460 L1053,450.4 L1037.6,464.9 L1022.1,478.8 L1006.7,491.9 L991.3,504.4 L975.8,516.2 L960.4,527.4 L945,537.9 L929.5,547.9 L914.1,557.4 L898.7,566.2 L883.2,574.6 L867.8,582.4 L852.4,589.7 L836.9,596.5 L821.5,602.9 L806.1,608.7 L790.6,614.2 L775.2,619.1 L759.8,623.7 L744.3,627.8 L728.9,631.5 L713.5,634.8 L698,637.7 L682.6,640.2 L667.2,642.4 L651.7,644.1 L636.3,645.4 L620.9,646.4 L605.4,647 L590,647.2 L574.6,647.1 L559.1,646.5 L543.7,645.6 L528.3,644.3 L512.8,642.6 L497.4,640.6 L482,638.1 L466.5,635.3 L451.1,632 L435.7,628.4 L420.2,624.3 L404.8,619.8 L389.4,614.8 L373.9,609.4 L358.5,603.6 L343.1,597.3 L327.6,590.5 L312.2,583.2 L296.8,575.4 L281.3,567 L265.9,558.2 L250.5,548.7 L235,538.7 L219.6,528.1 L204.2,516.9 L188.7,505 L173.3,492.5 L157.9,479.4 L142.4,465.5 L127,450.9Z"/></clipPath><g clip-path="url(#ojoc)"><path class="tapa sup izq"/><path class="tapa sup der"/><path class="tapa inf izq"/><path class="tapa inf der"/><path class="pestana sup" stroke-width="18"/><path class="pestana inf" stroke-width="18"/></g></g>
+</svg>
+      </div>
+      <p class="marca"><span style="--i:-2">A</span><span style="--i:-1">R</span><span style="--i:0">G</span><span style="--i:1">O</span><span style="--i:2">S</span></p>
+      <p class="lema">Seguridad ciudadana para municipios</p>
+    </div>
+  </div>
+
+  <section id="argos">
+    <div class="cabeza">
+      <h2>ARGOS</h2>
+      <div>
+        <p class="bajada">La central de seguridad de un municipio, en el navegador.</p>
+        <p>ARGOS digitaliza el patrullaje preventivo municipal, para la Municipalidad de Santo Domingo. En un equipo de cinco personas, yo diseñé y desarrollé la plataforma web para la central de operaciones y la administración, que es también el tema de mi tesina.</p>
+      </div>
+    </div>
+
+    <ul class="cifras">
+      <li><b class="sello">1.º</b><span>lugar en Gestión y Operaciones, Feria de Software USM 2026</span></li>
+      <li><b><span data-cuenta="30">30</span></b><span>pull requests míos integrados al repositorio web, revisados por el equipo</span></li>
+      <li><b><span data-cuenta="60">60</span> FPS</b><span>en el mapa con <span data-cuenta="15">15</span> patrullas en movimiento, medido en local con GPS simulado</span></li>
+    </ul>
+
+    <!-- Historia: cada paso es un módulo de ARGOS, con su texto y su captura. Con animaciones (argos.js),
+         las capturas pasan a un escenario fijo que cambia con el scroll; sin ellas, cada captura queda bajo su texto. -->
+    <div class="historia">
+      <div class="escenario" aria-hidden="true">
+        <div class="ventana">
+          <p class="ventana-barra"><i></i><i></i><i></i><span>argos <b class="ventana-modulo">Mapa</b></span></p>
+          <div class="capas"></div>
+        </div>
+        <ol class="riel"><li></li><li></li><li></li><li></li><li></li><li></li></ol>
+      </div>
+
+      <ol class="pasos">
+        <li class="paso" data-modulo="Mapa">
+          <div class="texto">
+            <p class="etiqueta">Mapa</p>
+            <h3>La central ve la comuna en vivo</h3>
+            <p>Flota en tiempo real, cuadrantes y un mapa de calor por cuadrante y por punto, hecho con MapLibre.</p>
+          </div>
+          <figure class="capa">
+            <div class="lienzo">
+              <img class="solo-claro" src="img/argos/mapa-claro.webp" width="1600" height="1000" alt="Mapa de ARGOS con la capa de calor, los cuadrantes y las patrullas, tema claro" loading="lazy">
+              <img class="solo-oscuro" src="img/argos/mapa-oscuro.webp" width="1600" height="1000" alt="Mapa de ARGOS con la capa de calor, los cuadrantes y las patrullas, tema oscuro" loading="lazy">
+              <ol class="pines" aria-hidden="true">
+                <li style="--x:44%;--y:42%"><span>Calor por cuadrante</span></li>
+                <li style="--x:61.5%;--y:37.5%"><span>Patrulla en vivo</span></li>
+                <li style="--x:89%;--y:68%" class="izq"><span>Cuadrantes más calientes</span></li>
+              </ol>
+            </div>
+          </figure>
+        </li>
+
+        <li class="paso" data-modulo="Incidentes">
+          <div class="texto">
+            <p class="etiqueta">Incidentes</p>
+            <h3>Cada atención, de punta a punta</h3>
+            <p>Se registran desde el mapa, y el detalle muestra el ciclo completo y quién atendió.</p>
+            <ol class="ciclo" aria-label="Ciclo de un incidente">
+              <li>Aviso</li><li>Acuse</li><li>Salida</li><li>Llegada</li><li>Cierre</li>
+            </ol>
+          </div>
+          <figure class="capa">
+            <div class="lienzo">
+              <img class="solo-claro" src="img/argos/incidentes-claro.webp" width="1600" height="1000" alt="Detalle de un incidente resuelto con su línea de tiempo y su ubicación, tema claro" loading="lazy">
+              <img class="solo-oscuro" src="img/argos/incidentes-oscuro.webp" width="1600" height="1000" alt="Detalle de un incidente resuelto con su línea de tiempo y su ubicación, tema oscuro" loading="lazy">
+              <ol class="pines" aria-hidden="true">
+                <li style="--x:50%;--y:34%"><span>Ciclo de vida</span></li>
+                <li style="--x:60%;--y:62%"><span>Dónde ocurrió</span></li>
+                <li style="--x:38%;--y:89%"><span>Quién lo atiende</span></li>
+              </ol>
+            </div>
+          </figure>
+        </li>
+
+        <li class="paso" data-modulo="Turnos">
+          <div class="texto">
+            <p class="etiqueta">Turnos</p>
+            <h3>El optimizador propone, la jefatura decide</h3>
+            <p>Propone la semana y avisa los choques antes de guardar; la jefatura revisa, ajusta y aprueba.</p>
+            <ol class="flujo" aria-label="Cómo se arma la semana">
+              <li><b>Propone</b></li><li><b>Revisa</b></li><li><b>Aprueba</b></li>
+            </ol>
+          </div>
+          <figure class="capa">
+            <div class="lienzo">
+              <img class="solo-claro" src="img/argos/turnos-claro.webp" width="1600" height="1000" alt="Semana de turnos con una propuesta del optimizador marcada en punteado, tema claro" loading="lazy">
+              <img class="solo-oscuro" src="img/argos/turnos-oscuro.webp" width="1600" height="1000" alt="Semana de turnos con una propuesta del optimizador marcada en punteado, tema oscuro" loading="lazy">
+              <ol class="pines" aria-hidden="true">
+                <li style="--x:72%;--y:40%" class="izq"><span>Propuesta en punteado</span></li>
+                <li style="--x:88%;--y:29%" class="izq"><span>Aviso antes de aprobar</span></li>
+              </ol>
+            </div>
+          </figure>
+        </li>
+
+        <li class="paso" data-modulo="Indicadores">
+          <div class="texto">
+            <p class="etiqueta">Indicadores</p>
+            <h3>Tableros que arma el propio municipio</h3>
+            <p>Los gráficos se arrastran y se ajustan en el tablero, y cada indicador se escribe como una fórmula de bloques, sin código. Gráficos con ECharts; exporta a PDF y CSV.</p>
+            <p class="formula" aria-label="Ejemplo de fórmula: contar resueltos dividido por contar incidentes"><span class="ej">Ejemplo</span><span class="fn">CONTAR(</span><span class="dato">Resueltos</span><span class="fn">)</span><span class="op">÷</span><span class="fn">CONTAR(</span><span class="dato">Incidentes</span><span class="fn">)</span><span class="igual">= 99,1 %</span></p>
+          </div>
+          <figure class="capa">
+            <div class="lienzo">
+              <img class="solo-claro" src="img/argos/kpis-claro.webp" width="1600" height="1000" alt="Resumen de indicadores con cifras del período y gráficos, tema claro" loading="lazy">
+              <img class="solo-oscuro" src="img/argos/kpis-oscuro.webp" width="1600" height="1000" alt="Resumen de indicadores con cifras del período y gráficos, tema oscuro" loading="lazy">
+              <ol class="pines" aria-hidden="true">
+                <li style="--x:43%;--y:30%"><span>Cifras del período</span></li>
+                <li style="--x:22%;--y:57%"><span>Gráficos que se arrastran</span></li>
+              </ol>
+            </div>
+          </figure>
+        </li>
+
+        <li class="paso" data-modulo="Configuración">
+          <div class="texto">
+            <p class="etiqueta">Configuración no-code</p>
+            <h3>Cada municipio se configura sin programar</h3>
+            <p>Funcionarios, categorías, flota y campos propios se definen desde la pantalla. Los formularios se generan desde un esquema: un campo nuevo, de doce tipos y con sus validaciones, aparece solo en el formulario, sin escribir código ni desplegar.</p>
+            <div class="armado" aria-hidden="true">
+              <ul class="tipos"><li>Texto</li><li>Fecha</li><li>Selección</li><li>Punto en el mapa</li></ul>
+              <ul class="formulario"><li><b>Patente</b><i></i></li><li><b>Hora del aviso</b><i></i></li><li><b>Gravedad</b><i></i></li><li><b>Ubicación</b><i></i></li></ul>
+            </div>
+          </div>
+          <figure class="capa">
+            <div class="lienzo">
+              <img class="solo-claro" src="img/argos/administracion-claro.webp" width="1600" height="1000" alt="Configuración del municipio en la sección Funcionarios, tema claro" loading="lazy">
+              <img class="solo-oscuro" src="img/argos/administracion-oscuro.webp" width="1600" height="1000" alt="Configuración del municipio en la sección Funcionarios, tema oscuro" loading="lazy">
+              <ol class="pines" aria-hidden="true">
+                <li style="--x:15%;--y:44.5%"><span>Campos propios</span></li>
+                <li style="--x:52%;--y:36%"><span>Funcionarios y roles</span></li>
+              </ol>
+            </div>
+          </figure>
+        </li>
+
+        <li class="paso" data-modulo="App del inspector">
+          <div class="texto">
+            <p class="etiqueta">App del inspector</p>
+            <h3>En la calle, desde el teléfono</h3>
+            <p>La hizo Branco Barra, del equipo: el inspector elige su móvil, inicia su turno y registra incidentes, incluso sin señal.</p>
+          </div>
+          <figure class="capa capa-telefonos">
+            <div class="lienzo telefonos">
+              <img src="img/argos/movil-1.webp" width="494" height="1072" alt="App móvil: el inspector elige en qué móvil está" loading="lazy">
+              <img src="img/argos/movil-2.webp" width="495" height="1072" alt="App móvil, segunda pantalla" loading="lazy">
+              <img src="img/argos/movil-3.webp" width="495" height="1072" alt="App móvil, tercera pantalla" loading="lazy">
+            </div>
+          </figure>
+        </li>
+      </ol>
+    </div>
+
+    <div class="cierre">
+      <div class="mi-parte">
+        <h3>Mi parte</h3>
+        <p>La web completa de la central: mapa, incidentes, turnos, indicadores y la configuración no-code de cada municipio, más parte de la consola con que el equipo administra a los municipios. Un ticket de Jira por tarea y cada cambio revisado por el equipo.</p>
+        <ul class="chips" aria-label="Tecnologías">
+          <li>Nuxt 4</li><li>Vue 3</li><li>TypeScript</li><li>GraphQL</li><li>MapLibre GL</li><li>ECharts</li><li>grid-layout-plus</li><li>Docker</li><li>Jira</li>
+        </ul>
+      </div>
+      <a class="despertar" href="https://argosspa.cl/">
+        <span class="ojo-cta"><img src="img/argos-emblema.svg" width="1181" height="888" alt=""></span>
+        <span class="cta-texto"><b>Conocer ARGOS</b><span>argosspa.cl</span></span>
+      </a>
+      <p class="nota">El código es privado y las capturas usan un municipio de demostración.</p>
+    </div>
+  </section>
+
+  <section id="areas">
+    <h2>Lo que sé hacer</h2>
+    <p class="bajada">Lo que aprendí en la carrera y dónde ya lo usé.</p>
+
+    <!-- Avance y malla de Ingeniería en Informática (USM), según mi resumen académico. Cada ramo lleva el color de su área;
+         los botones de área (y pasar sobre una tarjeta) resaltan sus ramos. argos.js anima la entrada. -->
+    <div class="avance">
+      <p class="avance-cifra"><b><span data-contar="44">44</span> de 46</b> ramos aprobados de Ingeniería en Informática en la USM, seis de ellos electivos que elegí. Me quedan Proyecto de Software II y Proyecto de Título, que es ARGOS.</p>
+      <p class="barra-avance" role="img" aria-label="44 de 46 ramos aprobados"><i style="--v:0.9565"></i></p>
+    </div>
+    <div class="filtro" role="group" aria-label="Resaltar un área o los electivos en la malla"><button type="button" data-area="software" aria-pressed="false">Desarrollo de software</button><button type="button" data-area="datos" aria-pressed="false">Datos e inteligencia artificial</button><button type="button" data-area="infra" aria-pressed="false">Infraestructura, cloud y DevOps</button><button type="button" data-area="movil" aria-pressed="false">Aplicaciones móviles</button><button type="button" data-area="redes" aria-pressed="false">Redes y seguridad</button><button type="button" data-area="gestion" aria-pressed="false">Gestión y negocio</button><button type="button" class="filtro-electivos" data-filtro="electivo" aria-pressed="false">Mis seis electivos</button><span class="clave-base">Formación base</span></div>
+    <div class="malla-marco">
+      <ol class="malla" aria-label="Malla de la carrera por semestre">
+        <li><p class="sem">Semestre 1</p><ul><li data-area="software">Programación</li><li data-area="base">Educación Física</li><li data-area="base">Inglés I</li><li data-area="base">Humanidades I</li><li data-area="base">Fundamento de la Matemática</li><li data-area="base">Introducción a la Ingeniería</li></ul></li>
+        <li><p class="sem">Semestre 2</p><ul><li data-area="software">Estructura de Datos</li><li data-area="base">Inglés II</li><li data-area="base">Humanidades II</li><li data-area="base">Introducción al Cálculo</li><li data-area="base">Educación Física II</li><li data-area="base">Química y Sociedad</li></ul></li>
+        <li><p class="sem">Semestre 3</p><ul><li data-area="software">Lenguaje de Programación</li><li data-area="datos">Base de Datos</li><li data-area="infra">Arquitectura y Organización de Computadores</li><li data-area="base">Introducción a la Física</li><li data-area="base">Inglés III</li><li data-area="base">Matemática de Ingeniería</li></ul></li>
+        <li><p class="sem">Semestre 4</p><ul><li data-area="software">Taller de Lenguaje de Programación</li><li data-area="software">Análisis y Diseño de Software</li><li data-area="datos">Estadística</li><li data-area="infra">Sistemas Operativos</li><li data-area="gestion">Administración de Empresas</li><li data-area="base">Física Mecánica</li></ul></li>
+        <li><p class="sem">Semestre 5</p><ul><li data-area="software">Ingeniería de Software</li><li data-area="datos">Ciencias de Datos</li><li data-area="redes">Redes de Computadores</li><li data-area="gestion">Sistemas Integrados de Gestión</li><li data-area="gestion">Introducción a las Finanzas</li><li data-area="gestion">Gestión de la Innovación</li></ul></li>
+        <li><p class="sem">Semestre 6</p><ul><li data-area="datos">Visualización</li><li data-area="datos">Inteligencia de Negocios</li><li data-area="infra">Taller de Administración de Sistemas</li><li data-area="gestion">Gestión del Emprendimiento</li><li data-area="gestion">Responsabilidad Social Empresarial y Ética Laboral</li><li data-area="gestion">Gestión de Proyectos</li></ul></li>
+        <li><p class="sem">Semestre 7</p><ul><li data-area="software">Proyecto de Software I</li><li data-area="software">Seminario de Título</li><li data-area="infra" class="electivo">Informática en Plataforma Cloud<small>Electivo</small></li><li data-area="infra" class="electivo">Prácticas DevOps e Integración Continua<small>Electivo</small></li><li data-area="redes" class="electivo">Tópicos en Seguridad Informática<small>Electivo</small></li></ul></li>
+        <li><p class="sem">Semestre 8</p><ul><li data-area="software" class="pendiente">Proyecto de Software II<small>En curso</small></li><li data-area="software" class="pendiente">Proyecto de Título<small>En curso</small></li><li data-area="movil" class="electivo">Desarrollo de Aplicaciones Móviles<small>Electivo</small></li><li data-area="datos" class="electivo">Inteligencia Artificial<small>Electivo</small></li><li data-area="software" class="electivo">Herramienta de Desarrollo<small>Electivo</small></li></ul></li>
+      </ol>
+    </div>
+
+    <dl class="areas">
+      <div data-area="software">
+        <dt>Desarrollo de software</dt>
+        <dd><b>Vue, Nuxt, React, Next.js, TypeScript, Tailwind CSS, Java con Spring Boot, Python con Django y Flask, Node.js, GraphQL</b>El panel de ARGOS, un sistema de indicadores en BICE VIDA y microservicios de la universidad.<span class="ramos"><span>11 ramos</span> Programación, Estructura de Datos, Lenguaje de Programación, Taller de Lenguaje de Programación, Análisis y Diseño de Software, Ingeniería de Software, Proyecto de Software I, Seminario de Título, Proyecto de Software II, Proyecto de Título, Herramienta de Desarrollo.</span></dd>
+      </div>
+      <div data-area="datos">
+        <dt>Datos e inteligencia artificial</dt>
+        <dd><b>pandas, scikit-learn, seaborn, Power BI, MongoDB, MySQL, Redis</b>Limpieza y agrupamiento (K-Means y DBSCAN) de los datos de admisión universitaria 2025, en pareja. Los indicadores y mapas de calor de ARGOS.<span class="ramos"><span>6 ramos</span> Base de Datos, Estadística, Ciencias de Datos, Visualización, Inteligencia de Negocios, Inteligencia Artificial.</span></dd>
+      </div>
+      <div data-area="infra">
+        <dt>Infraestructura, cloud y DevOps</dt>
+        <dd><b>Docker, Git, GitHub, Jenkins, SonarQube, Grafana, Bash, AWS, Nginx, Apache</b>En ARGOS, levantar todo el sistema en Docker con un comando y un panel de Grafana por municipio.<span class="ramos"><span>5 ramos</span> Arquitectura y Organización de Computadores, Sistemas Operativos, Taller de Administración de Sistemas, Informática en Plataforma Cloud, Prácticas DevOps e Integración Continua.</span></dd>
+      </div>
+      <div data-area="movil">
+        <dt>Aplicaciones móviles</dt>
+        <dd><b>Flutter, Dart</b>Proyectos del ramo de aplicaciones móviles.<span class="ramos"><span>1 ramo</span> Desarrollo de Aplicaciones Móviles.</span></dd>
+      </div>
+      <div data-area="redes">
+        <dt>Redes y seguridad</dt>
+        <dd><b>Cisco</b>Diseño de redes y gestión de servidores durante la carrera.<span class="ramos"><span>2 ramos</span> Redes de Computadores, Tópicos en Seguridad Informática.</span></dd>
+      </div>
+      <div data-area="gestion">
+        <dt>Gestión y negocio</dt>
+        <dd><b>Jira, BPMN</b>En ARGOS, un ticket de Jira por tarea; en mi práctica profesional, el proceso de calificación modelado en BPMN.<span class="ramos"><span>7 ramos</span> Administración de Empresas, Sistemas Integrados de Gestión, Introducción a las Finanzas, Gestión de la Innovación, Gestión del Emprendimiento, Responsabilidad Social Empresarial y Ética Laboral, Gestión de Proyectos.</span></dd>
+      </div>
+    </dl>
+
+    <!-- Proyectos: en vez de listarlos, un enlace directo al perfil de GitHub, donde está el código. -->
+    <div class="proyectos" id="proyectos">
+      <h3>Proyectos</h3>
+      <p>Mis proyectos de la universidad están en mi perfil de GitHub, con su código.</p>
+      <a class="github" href="https://github.com/THEBipex">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        <span><b>github.com/THEBipex</b><span>Ver mis proyectos en GitHub</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiencia</h2>
+    <p class="bajada">Dónde he trabajado y con qué herramientas. Cada una lleva el color de su área en «Lo que sé hacer».</p>
+    <!-- Línea de tiempo: con animaciones (saber.js), la línea baja con el scroll y cada experiencia se enciende al alcanzarla.
+         Las tecnologías llevan el color de su área en «Lo que sé hacer». -->
+    <ol class="linea-tiempo">
+      <li class="hito actual">
+        <p class="fecha">Marzo de 2026 a la fecha <span class="ahora">Ahora</span></p>
+        <div class="hito-cuerpo">
+          <h3>Desarrollador frontend y UX, ARGOS</h3>
+          <p>Diseño y desarrollo el panel web de la central de operaciones de la Municipalidad de Santo Domingo: mapa en vivo, incidentes, turnos, indicadores y la configuración no-code de cada municipio.</p>
+          <p>Equipo de cinco personas con Scrum. Llevo 30 pull requests integrados, cada uno revisado por el equipo.</p>
+          <ul class="tec" aria-label="Tecnologías"><li data-area="software">Nuxt 4</li><li data-area="software">Vue 3</li><li data-area="software">TypeScript</li><li data-area="software">GraphQL</li><li data-area="datos">MapLibre GL</li><li data-area="datos">ECharts</li><li data-area="infra">Docker</li><li data-area="infra">GitHub</li><li data-area="gestion">Jira</li><li data-area="gestion">Scrum</li></ul>
+        </div>
+      </li>
+      <li class="hito">
+        <p class="fecha">Junio a octubre de 2026</p>
+        <div class="hito-cuerpo">
+          <h3>Práctica profesional, Servicio Local de Educación Pública (SLEP)</h3>
+          <p>Desarrollé el proceso digital de calificación de funcionarios sobre la plataforma SIMPLE: informes de desempeño, precalificación, junta calificadora y apelación. Los puntajes se calculan en el formulario según el Decreto 1825.</p>
+          <p>Integré los formularios con las API del servicio, modelé el proceso en BPMN y escribí los manuales para funcionarios y calificadores.</p>
+          <ul class="tec" aria-label="Tecnologías"><li data-area="software">JavaScript</li><li data-area="software">HTML</li><li data-area="software">API REST</li><li data-area="gestion">SIMPLE</li><li data-area="gestion">BPMN</li></ul>
+        </div>
+      </li>
+      <li class="hito">
+        <p class="fecha">Enero a marzo de 2025</p>
+        <div class="hito-cuerpo">
+          <h3>Práctica en Arquitectura de Software, BICE VIDA</h3>
+          <p>Desarrollé un sistema web para visualizar los indicadores y niveles de arquitectura de la empresa, y así dar seguimiento a los equipos. Trabajé junto al equipo de arquitectura de software.</p>
+          <ul class="tec" aria-label="Tecnologías"><li data-area="software">Next.js</li><li data-area="software">React</li><li data-area="software">TypeScript</li><li data-area="software">Tailwind CSS</li><li data-area="software">Python</li></ul>
+        </div>
+      </li>
+      <li class="hito">
+        <p class="fecha">Enero a febrero de 2024</p>
+        <div class="hito-cuerpo">
+          <h3>Operario de temporada, Del Monte Fresh</h3>
+          <p>Trabajo en frigorífico y mantención de la cadena de frío de la fruta.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+
+  <section id="formacion">
+    <h2>Formación</h2>
+    <ol class="filas">
+      <li>
+        <p class="fecha">2022 a la fecha</p>
+        <div><h3>Ingeniería en Informática</h3><p>Universidad Técnica Federico Santa María.</p></div>
+      </li>
+      <li>
+        <p class="fecha">2018 a 2021</p>
+        <div><h3>Técnico de nivel medio en Conectividad y Redes</h3><p>Liceo Comercial de Los Andes.</p></div>
+      </li>
+      <li>
+        <p class="fecha">Idiomas</p>
+        <div><h3>Español e inglés</h3><p>Español nativo. Inglés <a href="https://cert.efset.org/es/6PCA5S">C1</a>.</p></div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer id="contacto">
+  <h2>Hablemos</h2>
+  <p class="bajada">Estoy en la Región de Valparaíso, Chile. Si tienes una vacante o un proyecto, escríbeme.</p>
+  <ul>
+    <li><span>Correo</span><a href="mailto:ff.bravov@gmail.com">ff.bravov@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ffbv/">linkedin.com/in/ffbv</a></li>
+    <li><span>GitHub</span><a href="https://github.com/THEBipex">github.com/THEBipex</a></li>
+  </ul>
+  <button class="boton linea" type="button" data-alternar>Cambiar tema</button>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="tema.js"></script>
+<script src="argos.js"></script>
+<script src="saber.js"></script>
+<script src="secciones.js"></script>
+</body>
+</html>
