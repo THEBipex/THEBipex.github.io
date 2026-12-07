@@ -13,6 +13,9 @@
   var elegibles = document.querySelectorAll('[data-poner]');
   var alternadores = document.querySelectorAll('[data-alternar]');
   var pausa = document.querySelector('[data-pausa]');
+  // El botón para pausar o reanudar la rotación es solo para la versión de prueba (localhost); en el sitio publicado no va.
+  var local = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  if (pausa && !local) { pausa.remove(); pausa = null; }
   var reloj = null;
   var mitad = null;
   var fin = null;
@@ -75,13 +78,13 @@
   function detener() {
     clearInterval(reloj);
     reloj = null;
-    pausa.textContent = 'Rotar fotos';
+    if (pausa) pausa.textContent = 'Rotar fotos';
   }
 
   function rotar() {
     clearInterval(reloj);
     reloj = setInterval(function () { if (!document.hidden) poner(otro(), true); }, CADA);
-    pausa.textContent = 'Pausar';
+    if (pausa) pausa.textContent = 'Pausar';
   }
 
   function elegir(t) {
@@ -92,7 +95,7 @@
 
   elegibles.forEach(function (b) { b.addEventListener('click', function () { elegir(b.dataset.poner); }); });
   alternadores.forEach(function (b) { b.addEventListener('click', function () { elegir(otro()); }); });
-  pausa.addEventListener('click', function () { if (reloj) detener(); else rotar(); });
+  if (pausa) pausa.addEventListener('click', function () { if (reloj) detener(); else rotar(); });
 
   // La rotación se detiene apenas la persona empieza a leer o a navegar.
   addEventListener('keydown', function (e) { if (e.key === 'Tab' && reloj) detener(); });
