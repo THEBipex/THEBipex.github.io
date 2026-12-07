@@ -310,7 +310,10 @@ h2 + .bajada { margin-top: 16px; }
 .ventana-barra b { color: #12241a; }
 .capas { position: relative; aspect-ratio: 16 / 10; }
 .capas .capa { position: absolute; inset: 0; }
-.capas .capa-telefonos { display: grid; align-items: end; padding: 7% 12% 0; background: #e8f3f8; }
+/* En el visor, los teléfonos se miden por el alto y quedan al centro del recuadro, con aire arriba y abajo. */
+.capas .capa-telefonos { display: flex; align-items: center; justify-content: center; background: #e8f3f8; }
+.capas .telefonos { width: 100%; height: 80%; align-items: center; }
+.capas .telefonos img { width: auto; height: 100%; }
 .capas .telefonos img { box-shadow: 0 14px 30px -14px rgb(18 36 26 / .5); }
 .riel { display: flex; gap: 6px; }
 .riel li { --r: 0; position: relative; flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--tinta) 20%, transparent); overflow: hidden; }
@@ -468,6 +471,8 @@ h2 + .bajada { margin-top: 16px; }
    Cada sección queda pegada cuando su final llega al borde inferior (--pega) y la siguiente sube encima como una hoja.
    La de abajo se oscurece y se aleja un poco con --tapa (0 a 1). */
 .apiladas main > section { position: sticky; top: var(--pega, 0px); transform: scale(calc(1 - var(--tapa, 0) * .05)); transform-origin: 50% 100%; }
+/* Pausa: al llegar al final de una sección, esta queda quieta y completa durante --pausa de scroll antes de que suba la siguiente. */
+.apiladas main > section + section { margin-top: var(--pausa, 45svh); }
 .apiladas main > section::after { content: ""; position: absolute; inset: 0; z-index: 5; border-radius: inherit; background: #12241a; opacity: calc(var(--tapa, 0) * .55); pointer-events: none; }
 .apiladas #areas, .apiladas #experiencia, .apiladas #formacion { background: var(--fondo); border-radius: 28px 28px 0 0; box-shadow: 0 -24px 48px -28px rgb(18 36 26 / .45); }
 .apiladas #formacion { padding-top: clamp(56px, 8vw, 120px); }
